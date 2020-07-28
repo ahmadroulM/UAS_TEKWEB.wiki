@@ -20,8 +20,7 @@
 ![](https://user-images.githubusercontent.com/62319241/88676962-e9c97080-d116-11ea-836c-c35cedf897d1.PNG)
   * **Membuat Module**
     untuk membuat aplikasi module maka buka cmd lalu ketik `ng d module aplikasi-produk`, maka akan menunjukan hasil sebagai berikut jika di buka 
-    menggunakan aplikasi edit text.
-![](https://user-images.githubusercontent.com/62317240/88475997-f7d49100-cf5e-11ea-81e3-503270eebcf6.PNG)
+    menggunakan aplikasi edit text.![](https://user-images.githubusercontent.com/62317240/88475997-f7d49100-cf5e-11ea-81e3-503270eebcf6.PNG)
   * **Membuat Halaman Baru**
     1. buka file projek-uas lalu open terminal di dalam folder tersebut , ketik `ng g c login` untuk menambah folder login seperti gambar berikut.
 ![](https://user-images.githubusercontent.com/62317240/88476103-d6c07000-cf5f-11ea-910c-93601ea012a5.PNG)
